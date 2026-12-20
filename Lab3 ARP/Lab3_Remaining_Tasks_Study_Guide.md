@@ -2,9 +2,17 @@
 
 **Group:** Utku Helvacı (18000051), Ege Soykara (23331162)
 
-This guide covers only the tasks that were **not yet captured** in the report. For each one
+This guide covers the tasks that were **not yet captured** in the report. For each one
 it gives: the idea behind it, the exact commands for our setup, what to screenshot, and the
 mistakes that usually cost points.
+
+> **Status (updated after the second lab session):** Tasks **C (Exp 8), D (Exp 9), and
+> E (Exp 10)** are now **DONE** — their screenshots are in the `second_lab/` folder and have
+> been folded into the report. Only **Task A (Exp 3)** and **Task B (Exp 7)** remain. The
+> completed sections are kept below for reference, each marked ✅ with the addresses actually used.
+>
+> Second-session machines: Source `192.168.181.136`/`00:e0:4c:68:00:25`,
+> Target `192.168.181.14`/`a4:0c:66:24:bb:eb`, Attacker `192.168.181.135`/`00:e0:4c:68:01:15`.
 
 ## Our lab environment (from the screenshots already taken)
 
@@ -84,7 +92,7 @@ Example: ./sendarp3 eth0 192.168.181.126 192.168.181.132 00:1f:d0:0f:98:77 00:11
 
 ---
 
-## Task C — Experiment 8: sending-host Wireshark + receiving-host before/after
+## ✅ Task C (DONE) — Experiment 8: sending-host Wireshark + receiving-host before/after
 
 **What's missing:** two things —
 1. Wireshark output on the **sending host (PC1)** while the replies go out.
@@ -134,7 +142,7 @@ them and update.
 
 ---
 
-## Task D — Experiment 9: dedicated ARP **reply** and ARP **spoofing-reply** packet screenshots
+## ✅ Task D (DONE) — Experiment 9: dedicated ARP **reply** and ARP **spoofing-reply** packet screenshots
 
 **What's missing:** the report filled the Ethernet/ARP field tables, but two *packet*
 screenshots were derived rather than captured:
@@ -182,7 +190,7 @@ reply (`0x0001 / 0x0800 / 6 / 4`). Only the opcode and the address fields differ
 
 ---
 
-## Task E — Experiment 10: Man-in-the-middle with **3 PCs** (nothing captured yet)
+## ✅ Task E (DONE) — Experiment 10: Man-in-the-middle with **3 PCs**
 
 **What's missing:** the entire experiment — it needs a third machine. Required screenshots:
 ARP caches **before** on source/target/attacker, the two program launches with Wireshark on
@@ -317,10 +325,10 @@ container for the before/after tables.
 
 ## Quick checklist
 
-- [ ] **A — Exp 3:** `arp -n` after ping (flush first)
-- [ ] **B — Exp 7:** `./sendarp3` usage output
-- [ ] **C — Exp 8:** sending-host Wireshark; receiving-host `arp -n` before/after + Wireshark
-- [ ] **D — Exp 9:** expanded **ARP reply** packet + expanded **ARP spoofing reply** packet
-- [ ] **E — Exp 10:** 3× `arp -n` before, 2× launch+Wireshark, 3× `arp -n` after, 2 field tables
+- [ ] **A — Exp 3:** `arp -n` after ping (flush first)  ← still to do
+- [ ] **B — Exp 7:** `./sendarp3` usage output  ← still to do
+- [x] **C — Exp 8:** sending-host Wireshark; receiving-host `arp -n` before/after + Wireshark
+- [x] **D — Exp 9:** expanded **ARP reply** packet + expanded **ARP spoofing reply** packet
+- [x] **E — Exp 10:** 3× `arp -n` before, 2× launch+Wireshark, 3× `arp -n` after, 2 field tables
 
 Drop the new screenshots into the folder and they can go straight into the report.
