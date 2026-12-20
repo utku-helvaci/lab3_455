@@ -6,10 +6,12 @@ This guide covers the tasks that were **not yet captured** in the report. For ea
 it gives: the idea behind it, the exact commands for our setup, what to screenshot, and the
 mistakes that usually cost points.
 
-> **Status (updated after the second lab session):** Tasks **C (Exp 8), D (Exp 9), and
-> E (Exp 10)** are now **DONE** — their screenshots are in the `second_lab/` folder and have
-> been folded into the report. Only **Task A (Exp 3)** and **Task B (Exp 7)** remain. The
-> completed sections are kept below for reference, each marked ✅ with the addresses actually used.
+> **Status — all items resolved.** Tasks **B (Exp 7), C (Exp 8), D (Exp 9), and E (Exp 10)**
+> are **DONE** and folded into the report (Exp 7's usage output is `task3missing.png`; Exp 8–10
+> are in `second_lab/`). **Task A (Exp 3)** — the separate ARP-table-after-ping shot — was
+> **intentionally skipped**; the resolved entry is already visible in the Experiment 2 ARP
+> table, so the report no longer flags it as missing. The completed sections are kept below for
+> reference, each marked ✅ with the addresses actually used.
 >
 > Second-session machines: Source `192.168.181.136`/`00:e0:4c:68:00:25`,
 > Target `192.168.181.14`/`a4:0c:66:24:bb:eb`, Attacker `192.168.181.135`/`00:e0:4c:68:01:15`.
@@ -32,7 +34,7 @@ mistakes that usually cost points.
 
 ---
 
-## Task A — Experiment 3: ARP table *after* ping
+## ⏭️ Task A (SKIPPED) — Experiment 3: ARP table *after* ping
 
 **What's missing:** a screenshot of the ARP cache *after* pinging, shown as a distinct step.
 
@@ -64,7 +66,7 @@ sequence above in one terminal so before/after are both visible).
 
 ---
 
-## Task B — Experiment 7: `./sendarp3` usage/help output
+## ✅ Task B (DONE) — Experiment 7: `./sendarp3` usage/help output
 
 **What's missing:** the screenshot of the program's **usage message** (run with no arguments).
 Screenshot `7.png` shows a *full run*, not the help text.
@@ -325,8 +327,8 @@ container for the before/after tables.
 
 ## Quick checklist
 
-- [ ] **A — Exp 3:** `arp -n` after ping (flush first)  ← still to do
-- [ ] **B — Exp 7:** `./sendarp3` usage output  ← still to do
+- [~] **A — Exp 3:** `arp -n` after ping (flush first)  ← skipped (covered by Exp 2 table)
+- [x] **B — Exp 7:** `./sendarp3` usage output  (captured: task3missing.png)
 - [x] **C — Exp 8:** sending-host Wireshark; receiving-host `arp -n` before/after + Wireshark
 - [x] **D — Exp 9:** expanded **ARP reply** packet + expanded **ARP spoofing reply** packet
 - [x] **E — Exp 10:** 3× `arp -n` before, 2× launch+Wireshark, 3× `arp -n` after, 2 field tables
